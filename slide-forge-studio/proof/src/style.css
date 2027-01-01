@@ -1,0 +1,7 @@
+/* Only what the proof's first slide needs. Everything else is slide-forge's own style. */
+.tiles { display: grid; grid-template-columns: repeat(20, 1fr); gap: 8px; margin-top: 34px; }
+.tile { aspect-ratio: 1; display: grid; place-items: center; border-radius: 9px; font: 600 13px var(--font-mono, monospace);
+  color: var(--ink-dim, #9aa6c4); background: rgba(124, 140, 255, .10); border: 1px solid rgba(124, 140, 255, .22); }
+.tile.hot { color: #04101a; background: var(--cyan, #3ce8ff); border-color: transparent; font-weight: 800; }
+[data-el] { will-change: auto; }
+.studio-mark { outline: 2px solid #ffd54a; outline-offset: 3px; }

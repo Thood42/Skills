@@ -1,0 +1,16 @@
+{
+  "name": "slide-forge-studio-proof",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Throwaway proof: three slides on the game studio's tape.",
+  "scripts": {
+    "studio": "node tools/studio/serve.mjs --open",
+    "studio:do": "node tools/studio/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "measure": "node tools/measure.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
